@@ -2,6 +2,16 @@
 .history/
 venv/
 PRD.md
+experiments/
+.claude/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
 
 # Python
 __pycache__/

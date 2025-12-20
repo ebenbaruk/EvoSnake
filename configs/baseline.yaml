@@ -1,0 +1,39 @@
+# EvoSnake Baseline Configuration
+
+experiment:
+  name: "baseline"
+  seed: 42
+  output_dir: "experiments/baseline"
+
+environment:
+  grid_size: 20
+  max_steps_base: 100
+  steps_per_food: 100
+
+agent:
+  layer_sizes: [15, 16, 16, 4]
+
+ga:
+  population_size: 100
+  generations: 200
+  tournament_size: 5
+  crossover_rate: 0.8
+  mutation_rate: 0.1
+  mutation_sigma: 0.3
+  elitism_count: 2
+  episodes_per_eval: 3
+  early_stopping_patience: 50
+
+fitness:
+  food_weight: 100
+  survival_weight: 0.1
+  efficiency_weight: 0.05
+
+logging:
+  log_interval: 1
+  checkpoint_interval: 10
+  save_population: false
+
+visualization:
+  cell_size: 20
+  fps: 10
